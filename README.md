@@ -64,12 +64,6 @@ Categorized orders based on their net order values:
 | ≥ 2,000 and < 5,000 | Medium |
 | < 2,000 | Low |
 
-All orders were included in the calculation, regardless of order status.
-
-ject ## 📸 Project Screenshots
-
-Screenshots of the data cleaning, transformation, and final results will be added here.
-
 ## 📚 Key Learnings
 
 Through this project, I gained practical experience in:
@@ -90,4 +84,4 @@ I believe that consistent practice and hands-on projects are essential for devel
 
 **Feedback and suggestions are always welcome!**
 
----
+
